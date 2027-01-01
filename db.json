@@ -1,0 +1,95 @@
+{
+  "itens": [
+    {
+      "id": "1",
+      "tipo": "achado",
+      "titulo": "Chave com chaveiro de coruja",
+      "descricao": "Molho com 3 chaves e um chaveiro de coruja azul.",
+      "categoria": "Chaves",
+      "local": "Praça XV de Novembro, perto da figueira",
+      "coordenada": { "latitude": -27.5975, "longitude": -48.5498 },
+      "foto": "",
+      "status": "aberto",
+      "criadoEm": "2026-12-30T14:30:00.000Z",
+      "usuarioId": "1",
+      "nomeContato": "Ana",
+      "whatsapp": "48999990001"
+    },
+    {
+      "id": "2",
+      "tipo": "perdido",
+      "titulo": "Carteira marrom com documentos",
+      "descricao": "Carteira de couro marrom com documentos e cartão de ônibus.",
+      "categoria": "Documentos",
+      "local": "TICEN, Terminal do Centro",
+      "coordenada": null,
+      "foto": "",
+      "status": "aberto",
+      "criadoEm": "2026-12-29T09:10:00.000Z",
+      "usuarioId": "2",
+      "nomeContato": "Bruno",
+      "whatsapp": "48999990002"
+    },
+    {
+      "id": "3",
+      "tipo": "achado",
+      "titulo": "Cachorro com coleira azul",
+      "descricao": "Cachorro caramelo, dócil, com coleira azul e sem plaquinha.",
+      "categoria": "Pets",
+      "local": "Parque de Coqueiros",
+      "coordenada": { "latitude": -27.6016, "longitude": -48.5745 },
+      "foto": "",
+      "status": "aberto",
+      "criadoEm": "2026-12-28T17:45:00.000Z",
+      "usuarioId": "1",
+      "nomeContato": "Ana",
+      "whatsapp": "48999990001"
+    },
+    {
+      "id": "4",
+      "tipo": "perdido",
+      "titulo": "Fone de ouvido preto",
+      "descricao": "Fone sem fio preto, dentro de um estojo com adesivo.",
+      "categoria": "Eletrônicos",
+      "local": "Biblioteca Central da UFSC",
+      "coordenada": { "latitude": -27.5993, "longitude": -48.5199 },
+      "foto": "",
+      "status": "aberto",
+      "criadoEm": "2026-12-27T11:20:00.000Z",
+      "usuarioId": "2",
+      "nomeContato": "Bruno",
+      "whatsapp": "48999990002"
+    },
+    {
+      "id": "5",
+      "tipo": "achado",
+      "titulo": "Casaco jeans",
+      "descricao": "Casaco jeans azul, tamanho M, deixado em uma cadeira.",
+      "categoria": "Roupas",
+      "local": "Mercado Público de Florianópolis",
+      "coordenada": { "latitude": -27.5974, "longitude": -48.5529 },
+      "foto": "",
+      "status": "resolvido",
+      "criadoEm": "2026-12-26T19:00:00.000Z",
+      "usuarioId": "1",
+      "nomeContato": "Ana",
+      "whatsapp": "48999990001"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Ana",
+      "email": "ana@foundit.app",
+      "senha": "123456",
+      "whatsapp": "48999990001"
+    },
+    {
+      "id": "2",
+      "nome": "Bruno",
+      "email": "bruno@foundit.app",
+      "senha": "123456",
+      "whatsapp": "48999990002"
+    }
+  ]
+}
