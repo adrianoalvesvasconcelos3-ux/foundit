@@ -1,8 +1,9 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Tabs } from 'expo-router';
+import { tema } from '../../theme';
 
-const COR_ATIVA = '#0F766E';
-const COR_INATIVA = '#6B7280';
+const COR_ATIVA = tema.primaria;
+const COR_INATIVA = tema.textoSuave;
 
 export default function TabsLayout() {
   return (
